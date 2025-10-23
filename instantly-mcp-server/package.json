@@ -1,0 +1,36 @@
+{
+  "name": "instantly-mcp-server",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for Instantly.ai API integration",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "instantly-mcp-server": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "watch": "tsc --watch",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "instantly",
+    "email",
+    "outreach",
+    "campaigns",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
